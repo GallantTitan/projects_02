@@ -1,2 +1,2 @@
 # Author: Khubayb Saleem
-# projects_02
+# Day 02: Testing my Python skills by writing some programs
