@@ -1,4 +1,4 @@
-# Number Guessing Game
+# Python Practice Programs
 
 **Author:** Khubayb Saleem
 
