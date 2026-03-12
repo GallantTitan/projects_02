@@ -15,3 +15,4 @@ The program gives hints like **"Try higher"** or **"Try lower"** after each gues
 * `if / elif / else`
 * user input
 * basic game logic
+* file handling
